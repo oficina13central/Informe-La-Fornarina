@@ -66,7 +66,7 @@ const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
 
   if (url.pathname === "/health") {
-    send(res, 200, JSON.stringify({ ok: true }), "application/json; charset=utf-8");
+    send(res, 200, JSON.stringify({ ok: true, sheetId: SHEET_ID }), "application/json; charset=utf-8");
     return;
   }
 
