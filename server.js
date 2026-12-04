@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const PORT = process.env.PORT || 3000;
-const SHEET_ID = process.env.GOOGLE_SHEET_ID || "11ObpaDhZ9j1UKpzMyP-mag2RCx-qeJVQ0K-KZD7RMrQ";
+const SHEET_ID = process.env.GOOGLE_SHEET_ID || "1EXuwBNPaF7sFxwR-B3CZjGxY2M7DlFf-CzAoxIas1fI";
 const PUBLIC_DIR = path.join(__dirname, "public");
 const CACHE_MS = 5 * 60 * 1000;
 

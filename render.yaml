@@ -8,4 +8,4 @@ services:
     healthCheckPath: /health
     envVars:
       - key: GOOGLE_SHEET_ID
-        value: 11ObpaDhZ9j1UKpzMyP-mag2RCx-qeJVQ0K-KZD7RMrQ
+        value: 1EXuwBNPaF7sFxwR-B3CZjGxY2M7DlFf-CzAoxIas1fI
